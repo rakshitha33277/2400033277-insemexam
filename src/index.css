@@ -1,0 +1,8 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #b3e5fc, #e1f5fe);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
